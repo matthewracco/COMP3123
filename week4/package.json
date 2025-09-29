@@ -1,0 +1,19 @@
+{
+  "name": "week4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "101303971_COMP3123-exec04.js",
+  "scripts": {
+    "start": "node 101303971_COMP3123-exec04.js",
+    "dev": "nodemon 101303971_COMP3123-exec04.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
